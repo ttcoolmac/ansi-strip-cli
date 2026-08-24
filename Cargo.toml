@@ -1,0 +1,17 @@
+[package]
+name = "ansi-strip-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Owen Bishop"]
+license = "MIT"
+description = "Strip ANSI escape sequences from logs and count sequence classes."
+
+[lib]
+name = "ansistrip"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ansistrip"
+path = "src/main.rs"
+
+[dependencies]
